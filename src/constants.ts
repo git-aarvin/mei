@@ -4,8 +4,6 @@ export const ATLAS_Z = 1.96;
 export const FRONTIER_TASKS = 132;
 export const FRONTIER_SWE_TASKS = 34;
 export const VERSION = "2.1";
-export const GITHUB_URL = "https://github.com/git-aarvin/mei";
-export const GITHUB_STARS = 36;
 
 // Reference statistics frozen from the 14 models scored before grok-4.7 was added.
 // Scores are measured against these, so adding a model does not move existing ones.

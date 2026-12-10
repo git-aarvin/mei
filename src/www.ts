@@ -1,6 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { GITHUB_STARS, GITHUB_URL, SCALE_CENTER, SCALE_SPREAD, VERSION } from "./constants.ts";
+import { SCALE_CENTER, SCALE_SPREAD, VERSION } from "./constants.ts";
 import { models, type Vendor } from "./data.ts";
 import { result, total } from "./index.ts";
 import { cost, costTotal } from "./costs.ts";
@@ -674,8 +674,6 @@ const theme = (palette: typeof light, shade: (hex: string) => string, stripe: (h
 const lightTheme = theme(light, (hex) => hex, (hex) => tint(hex, 0.55));
 const darkTheme = theme(dark, (hex) => mix(hex, dark.bg, 0.3), (hex) => mix(hex, dark.bg, 0.55));
 
-const starIcon = `<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 .5l2.2 4.9 5.3.5-4 3.6 1.2 5.2L8 11.9l-4.7 2.8 1.2-5.2-4-3.6 5.3-.5z"/></svg>`;
-
 const font = (await readFile(join(import.meta.dirname, "..", "Nimbus.woff2"))).toString("base64");
 
 const css = `
@@ -695,9 +693,6 @@ ul.prose{padding-left:20px}
 .lede+.lede{margin-top:0;color:var(--muted)}
 .pi{display:inline-block;width:.85em;height:.85em;margin-right:.3em;vertical-align:-.08em}
 .credit{margin:16px 0 0;font-size:14px;color:var(--muted)}
-.star{margin:20px 0 0;font-size:14px}
-.star svg{width:.85em;height:.85em;margin-right:.4em;vertical-align:-.05em;fill:currentColor}
-.star .count{color:var(--muted)}
 h2+p{max-width:none;margin-top:8px;color:var(--muted)}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:1px solid var(--text);outline-offset:2px}
@@ -774,7 +769,6 @@ tr[data-state=off] .sw{opacity:.3}
 }
 @media (pointer:coarse){
 .chip,th button{min-height:44px}
-.star a{display:inline-block;padding:10px 0}
 .exports dt,.exports a{padding:12px 0}
 }
 `
@@ -811,7 +805,6 @@ ${css}
 <h1 class="sr">Models Engineering Index ${VERSION}</h1>
 <p class="lede">The ${icon}Models Engineering Index ${VERSION} combines various high-quality evaluations to accurately assess language models&rsquo; engineering performance.</p>
 <p class="lede">Rather than simply passing tests or brute-forcing problems, the included evaluations measure the maintainability and quality of output for a more meaningful score.</p>
-<p class="star"><a href="${GITHUB_URL}" rel="noreferrer" aria-label="Star on GitHub, ${GITHUB_STARS} stars">${starIcon}Star on GitHub</a> <span class="count">(${GITHUB_STARS})</span></p>
 <div class="controls" role="group" aria-label="Show vendors">${chips}</div>
 ${legend(false)}
 </header>

@@ -541,14 +541,14 @@ const indexBars = bars(
 	"index",
 	total,
 );
-const tokenRows = rows.toSorted((a, b) => b.tokens - a.tokens);
+const tokenRows = rows.toSorted((a, b) => a.tokens - b.tokens);
 const tokenBars = bars(
 	tokenRows.map((row) => ({ model: row.model, note: String(row.tokensScored), partial: row.tokensScored < usageTotal, value: row.tokens, vendor: row.vendor })),
 	Math.ceil(Math.max(...rows.map((row) => row.tokens))),
 	"ratio",
 	usageTotal,
 );
-const costRows = rows.toSorted((a, b) => b.cost - a.cost);
+const costRows = rows.toSorted((a, b) => a.cost - b.cost);
 const costBars = bars(
 	costRows.map((row) => ({ model: row.model, note: String(row.costScored), partial: row.costScored < costTotal, value: row.cost, vendor: row.vendor })),
 	Math.ceil(Math.max(...rows.map((row) => row.cost))),

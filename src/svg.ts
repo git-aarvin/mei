@@ -323,7 +323,7 @@ export function index(): string {
 }
 
 export function tokens(): string {
-	const sorted = rows.toSorted((a, b) => b.tokens - a.tokens || a.model.localeCompare(b.model));
+	const sorted = rows.toSorted((a, b) => a.tokens - b.tokens || a.model.localeCompare(b.model));
 	const ceiling = Math.ceil(Math.max(...sorted.map((row) => row.tokens)));
 	const items = sorted.map((row) => ({
 		model: row.model,
@@ -340,7 +340,7 @@ export function tokens(): string {
 }
 
 export function costs(): string {
-	const sorted = rows.toSorted((a, b) => b.cost - a.cost || a.model.localeCompare(b.model));
+	const sorted = rows.toSorted((a, b) => a.cost - b.cost || a.model.localeCompare(b.model));
 	const ceiling = Math.ceil(Math.max(...sorted.map((row) => row.cost)));
 	const items = sorted.map((row) => ({
 		model: row.model,

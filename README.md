@@ -33,6 +33,7 @@ A dash means the model was not scored on that benchmark. † marks incomplete mo
 | Model | Vendor | Index | Error | Scored | Tokens | Cost | Atlas | FrontierCode | FrontierSWE | Vibe |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | fable-5.2 | Anthropic | 51.03 | ±3.57 | 4/4 | 1.40× | 3.81× | 80.55 | 50.2 | 69.9 | 83.52 |
+| astra-6.3 † | OpenAI | 46.44 | ±4.35 | 2/4 | 0.54× | 2.19× | – | 44.1 | – | 85.22 |
 | opus-5.5 | Anthropic | 43.79 | ±3.84 | 4/4 | 2.86× | 3.36× | 77.45 | 47.3 | 62.3 | 78.49 |
 | neon-4 | Google | 42.11 | ±3.57 | 4/4 | 0.76× | 1.34× | 72.01 | 46.2 | 62.4 | 80.23 |
 | sonnet-5.5 | Anthropic | 39.27 | ±3.97 | 4/4 | 4.66× | 3.32× | 68.28 | 42.2 | 61.9 | 80.88 |

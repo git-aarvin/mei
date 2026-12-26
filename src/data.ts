@@ -266,7 +266,7 @@ export const models: Readonly<Record<string, ModelData>> = {
 			vibe: { score: 76.16, margin: 3.76, tokens: 17300000, cost: 4.55 },
 		},
 	},
-	"qwen-4-max": {
+	"4-max": {
 		vendor: "alibaba",
 		benchmarks: {
 			atlas: { score: null, margin: null, tokens: null, cost: null },

@@ -6,14 +6,14 @@ export const FRONTIER_SWE_TASKS = 34;
 export const VERSION = "2.6";
 
 export const BENCHMARK_STATS = {
-	atlas: { mean: 63.906666666666666, std: 7.405189996812296 },
-	cursorBench: { mean: 55.107142857142854, std: 9.130753707405875 },
-	frontier3d: { mean: 1128.375, std: 377.31384068835854 },
-	frontierCode: { mean: 37.27857142857143, std: 11.983749626141263 },
-	frontierSwe: { mean: 43.88333333333333, std: 14.231118094591945 },
+	atlas: { mean: 64.5276923076923, std: 7.43281203008365 },
+	cursorBench: { mean: 55.526666666666664, std: 8.959722217916259 },
+	frontier3d: { mean: 1044.9, std: 384.29375482825634 },
+	frontierCode: { mean: 36.925000000000004, std: 11.35822939546477 },
+	frontierSwe: { mean: 44.5923076923077, std: 13.891638965078767 },
 	programBench: { mean: 8.25, std: 8.97287579318916 },
-	vibe: { mean: 74.60900000000001, std: 5.9150147083502675 },
+	vibe: { mean: 74.19565217391305, std: 5.929899790990649 },
 } as const;
-export const INDEX_STATS = { mean: -0.07250893977272503, std: 0.8658751612607398 } as const;
-export const TOKENS_LOG_MEANS = { cursorBench: 11.645344330334714, frontierCode: 11.212731556150302, programBench: 17.784760547820955, vibe: 16.775053016990867 } as const;
-export const COST_LOG_MEANS = { atlas: 5.865954487603507, cursorBench: 1.0886855285048973, frontier3d: 2.274326261834926, frontierCode: 0.8120896886876219, frontierSwe: 4.183546704058334, programBench: 2.4829811231872467, vibe: 1.2079313220824477 } as const;
+export const INDEX_STATS = { mean: -0.10621767386759293, std: 0.8871290207781247 } as const;
+export const TOKENS_LOG_MEANS = { cursorBench: 11.684690655679619, frontierCode: 11.268416444579229, programBench: 17.784760547820955, vibe: 16.826938422353752 } as const;
+export const COST_LOG_MEANS = { atlas: 5.925160415129868, cursorBench: 1.1554817420092642, frontier3d: 2.0576486844147865, frontierCode: 0.7743015451846477, frontierSwe: 4.176901685726618, programBench: 2.4829811231872467, vibe: 1.3645612566781489 } as const;

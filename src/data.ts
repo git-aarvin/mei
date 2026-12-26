@@ -1,4 +1,4 @@
-export type Vendor = "amazon" | "anthropic" | "deepseek" | "google" | "meta" | "minimax" | "moonshot" | "openai" | "spacexsi" | "thinkingmachines";
+export type Vendor = "alibaba" | "amazon" | "anthropic" | "deepseek" | "google" | "meta" | "minimax" | "moonshot" | "openai" | "spacexsi" | "thinkingmachines" | "zai";
 
 export type ModelData = {
 	readonly vendor: Vendor;
@@ -248,10 +248,46 @@ export const models: Readonly<Record<string, ModelData>> = {
 			atlas: { score: null, margin: null, tokens: null, cost: null },
 			cursorBench: { score: null, tokens: null, cost: null },
 			frontier3d: { score: 1038, margin: 97, tokens: null, cost: 0.37 },
-			frontierCode: { score: null, tokens: null, cost: null },
+			frontierCode: { score: 30, tokens: 87000, cost: 0.56 },
 			frontierSwe: { score: 39.7, margin: null, tokens: null, cost: null },
 			programBench: { score: null, margin: null, tokens: null, cost: null },
 			vibe: { score: 72.93, margin: 4.08, tokens: 40510000, cost: 0.56 },
+		},
+	},
+	"hydrogen-4": {
+		vendor: "google",
+		benchmarks: {
+			atlas: { score: 71.98, margin: 5.44, tokens: null, cost: 761.76 },
+			cursorBench: { score: 61.4, tokens: 205981, cost: 8.09 },
+			frontier3d: { score: null, margin: null, tokens: null, cost: null },
+			frontierCode: { score: 38.9, tokens: 153700, cost: 4.95 },
+			frontierSwe: { score: 53.1, margin: 8, tokens: null, cost: 61.79 },
+			programBench: { score: null, margin: null, tokens: null, cost: null },
+			vibe: { score: 76.16, margin: 3.76, tokens: 17300000, cost: 4.55 },
+		},
+	},
+	"qwen-4-max": {
+		vendor: "alibaba",
+		benchmarks: {
+			atlas: { score: null, margin: null, tokens: null, cost: null },
+			cursorBench: { score: null, tokens: null, cost: null },
+			frontier3d: { score: 883, margin: 117.5, tokens: null, cost: 2.91 },
+			frontierCode: { score: null, tokens: null, cost: null },
+			frontierSwe: { score: null, margin: null, tokens: null, cost: null },
+			programBench: { score: null, margin: null, tokens: null, cost: null },
+			vibe: { score: 74.05, margin: 3.86, tokens: 31210000, cost: 41.4 },
+		},
+	},
+	"glm-5.4": {
+		vendor: "zai",
+		benchmarks: {
+			atlas: { score: null, margin: null, tokens: null, cost: null },
+			cursorBench: { score: null, tokens: null, cost: null },
+			frontier3d: { score: 539, margin: 186.5, tokens: null, cost: 3.72 },
+			frontierCode: { score: null, tokens: null, cost: null },
+			frontierSwe: { score: null, margin: null, tokens: null, cost: null },
+			programBench: { score: null, margin: null, tokens: null, cost: null },
+			vibe: { score: 64.11, margin: 4.58, tokens: 43840000, cost: 7.3 },
 		},
 	},
 };

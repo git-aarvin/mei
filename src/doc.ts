@@ -26,6 +26,7 @@ const times = "\u00d7";
 const plusMinus = "\u00b1";
 const dash = "\u2013";
 const vendorNames: Readonly<Record<Vendor, string>> = {
+	alibaba: "Alibaba",
 	amazon: "Amazon",
 	anthropic: "Anthropic",
 	deepseek: "DeepSeek",
@@ -36,6 +37,7 @@ const vendorNames: Readonly<Record<Vendor, string>> = {
 	openai: "OpenAI",
 	spacexsi: "SpaceXSI",
 	thinkingmachines: "Thinking Machines",
+	zai: "Z.ai",
 };
 
 const esc = (text: string): string => text.replace(/[\\`*_{}[\]<>|]/g, (ch) => `\\${ch}`);

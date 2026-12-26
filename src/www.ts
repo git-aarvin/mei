@@ -69,6 +69,7 @@ const dash = "\u2013";
 const step = 10;
 const logTicks = [100, 50, 20, 10, 5, 2, 1, 0.5, 0.2, 0.1, 0.05, 0.02, 0.01, 0.005, 0.002, 0.001] as const;
 const vendorNames: Readonly<Record<Vendor, string>> = {
+	alibaba: "Alibaba",
 	amazon: "Amazon",
 	anthropic: "Anthropic",
 	deepseek: "DeepSeek",
@@ -79,6 +80,7 @@ const vendorNames: Readonly<Record<Vendor, string>> = {
 	openai: "OpenAI",
 	spacexsi: "SpaceXSI",
 	thinkingmachines: "Thinking Machines",
+	zai: "Z.ai",
 };
 const vendorKeys = Object.keys(vendors) as readonly Vendor[];
 

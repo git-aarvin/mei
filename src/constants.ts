@@ -3,7 +3,7 @@ export const SCALE_SPREAD = 12.5;
 export const ATLAS_Z = 1.96;
 export const FRONTIER_TASKS = 132;
 export const FRONTIER_SWE_TASKS = 34;
-export const VERSION = "2.6";
+export const VERSION = "2.7";
 
 export const BENCHMARK_STATS = {
 	atlas: { mean: 64.5276923076923, std: 7.43281203008365 },

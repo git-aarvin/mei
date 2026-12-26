@@ -925,6 +925,7 @@ ${section("table", "Table", `Sort by any column. A dash means the model was not 
 <section id="changes" aria-labelledby="changes-title">
 <h2 id="changes-title">Changes</h2>
 <ul class="prose">
+<li>2.7 adds Gemini 4 Hydrogen from Google, Qwen 4 Max from Alibaba and GLM-5.4 from Z.ai, adds DeepSeek V4.1 Flash 1214's FrontierCode score, and resets the bases.</li>
 <li>2.6 adds Frontier3D from Million as a seventh benchmark, with its cost included in the cost comparison, and resets the bases.</li>
 <li>2.5 adds CursorBench 4.1 from Cursor as a sixth benchmark, with its tokens and cost included in the usage and cost comparisons, and resets the bases.</li>
 <li>Ember 1.1 and Wonder Full from Meta have been added.</li>

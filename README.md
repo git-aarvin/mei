@@ -32,7 +32,7 @@ A dash means the model was not scored on that benchmark. † marks uncertain mod
 
 | Model | Vendor | Index | Error | Scored | Tokens | Cost | Atlas | CursorBench | Frontier3D | FrontierCode | FrontierSWE | ProgramBench | TeslaBench | TML-DestructiveActions | TML-SafeAgent | Vibe |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| grok-5 † | SpaceXSI | 54.28 | ±2.64 | 2/9 | 0.49× | 1.35× | – | 67.5 | – | – | 71.9 | – | 85.3 | – | – | – |
+| 5-beta † | SpaceXSI | 53.25 | ±2.03 | 3/9 | 0.49× | 1.48× | – | 67.5 | 1567 | – | 71.9 | – | 85.3 | – | – | – |
 | opus-5.6 | Anthropic | 47.86 | ±1.92 | 5/9 | 0.96× | 3.14× | – | 63.9 | 1660 | 57.6 | – | 22.00 | 82.7 | – | – | 80.47 |
 | fable-5.2 | Anthropic | 47.47 | ±1.48 | 9/9 | 2.56× | 8.15× | 80.55 | 61.3 | 1490 | 50.2 | 69.9 | 19.00 | 82.2 | 100.00 | 94.05 | 83.52 |
 | 6.3-astra | OpenAI | 45.02 | ±1.37 | 7/9 | 0.60× | 2.22× | – | 67.7 | 1531 | 44.1 | – | 18.50 | 82.0 | 98.28 | 93.81 | 85.22 |

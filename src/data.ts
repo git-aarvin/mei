@@ -332,12 +332,12 @@ export const models: Readonly<Record<string, ModelData>> = {
 			vibe: { score: 64.11, margin: 4.58, tokens: 43840000, cost: 7.3 },
 		},
 	},
-	"grok-5": {
+	"5-beta": {
 		vendor: "spacexsi",
 		benchmarks: {
 			atlas: { score: null, margin: null, tokens: null, cost: null },
 			cursorBench: { score: 67.5, tokens: 63464, cost: 8.25 },
-			frontier3d: { score: null, margin: null, tokens: null, cost: null },
+			frontier3d: { score: 1567, margin: 81.5, tokens: null, cost: 12.69 },
 			frontierCode: { score: null, tokens: null, cost: null },
 			frontierSwe: { score: 71.9, margin: null, tokens: null, cost: null },
 			programBench: { score: null, margin: null, tokens: null, cost: null },
